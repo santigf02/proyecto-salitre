@@ -1,9 +1,9 @@
 <?php
 // Configuración de la base de datos
-$host = 'localhost';
-$dbname = 'salitre_db';
-$usuario = 'root';
-$contrasena = '';
+$host = 'sql302.infinityfree.com' ;
+$dbname = 'if0_42040487_salitre_db';
+$usuario = 'if0_42040487';
+$contrasena = 'qoLE6oB3nisOBfO';
 
 try {
     $pdo = new PDO(

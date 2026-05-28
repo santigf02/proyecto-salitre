@@ -1,8 +1,7 @@
 -- Base de datos: salitre_db
 -- Cotejamiento: utf8mb4_unicode_ci
 
-CREATE DATABASE IF NOT EXISTS salitre_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE salitre_db;
+
 
 -- Tabla de administradores
 CREATE TABLE IF NOT EXISTS usuarios (
